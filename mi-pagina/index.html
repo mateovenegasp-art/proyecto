@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Optimiza hoy, ahorra mañana</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+ margin:0;
+ padding:0;
+ box-sizing:border-box;
+ font-family:'Poppins',sans-serif;
+ scroll-behavior:smooth;
+}
+
+body{
+ background:#f4f7fb;
+ color:#333;
+}
+
+/* HEADER */
+header{
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ padding:20px 8%;
+ background:white;
+ box-shadow:0 2px 10px rgba(0,0,0,0.05);
+ position:fixed;
+ width:100%;
+ top:0;
+ z-index:1000;
+}
+
+.logo{
+ font-size:22px;
+ font-weight:700;
+ color:#2563eb;
+}
+
+nav a{
+ margin-left:25px;
+ text-decoration:none;
+ color:#333;
+ font-weight:500;
+}
+
+/* HERO */
+.hero{
+ height:100vh;
+ display:flex;
+ justify-content:center;
+ align-items:center;
+ text-align:center;
+ padding:0 20px;
+ background:linear-gradient(135deg,#2563eb,#1e3a8a);
+ color:white;
+}
+
+.hero h1{
+ font-size:44px;
+ margin-bottom:15px;
+}
+
+.hero p{
+ font-size:20px;
+ margin-bottom:30px;
+}
+
+.btn{
+ padding:12px 25px;
+ border:none;
+ border-radius:30px;
+ background:white;
+ color:#2563eb;
+ font-weight:600;
+ cursor:pointer;
+}
+
+/* SECCIONES */
+section{
+ padding:90px 8%;
+}
+
+.section-title{
+ text-align:center;
+ font-size:32px;
+ margin-bottom:50px;
+}
+
+/* SERVICIOS */
+.services{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+ gap:25px;
+}
+
+.card{
+ background:white;
+ padding:30px;
+ border-radius:15px;
+ box-shadow:0 10px 25px rgba(0,0,0,0.08);
+ text-align:center;
+}
+
+/* PRECIOS */
+.pricing{
+ background:#eef2ff;
+}
+
+.price-cards{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+ gap:30px;
+}
+
+.price-card{
+ background:white;
+ padding:35px;
+ border-radius:18px;
+ text-align:center;
+ box-shadow:0 10px 30px rgba(0,0,0,0.08);
+}
+
+.price{
+ font-size:34px;
+ font-weight:700;
+ color:#2563eb;
+ margin:20px 0;
+}
+
+/* GALERIA */
+.gallery{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+ gap:20px;
+}
+
+.gallery img{
+ width:100%;
+ border-radius:12px;
+ transition:0.3s;
+}
+
+.gallery img:hover{
+ transform:scale(1.05);
+}
+
+/* VIDEO */
+.video-container{
+ max-width:800px;
+ margin:auto;
+}
+
+video{
+ width:100%;
+ border-radius:12px;
+}
+
+/* CONTACTO */
+.contact{
+ background:#f9fafc;
+}
+
+form{
+ max-width:500px;
+ margin:auto;
+ display:flex;
+ flex-direction:column;
+ gap:15px;
+}
+
+input,textarea{
+ padding:12px;
+ border-radius:8px;
+ border:1px solid #ccc;
+}
+
+/* FOOTER */
+footer{
+ background:#1e3a8a;
+ color:white;
+ text-align:center;
+ padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">Optimiza hoy, ahorra mañana</div>
+<nav>
+<a href="#servicios">Servicios</a>
+<a href="#precios">Precios</a>
+<a href="#galeria">Galería</a>
+<a href="#video">Video</a>
+<a href="#contacto">Contacto</a>
+</nav>
+</header>
+
+<section class="hero">
+<div>
+<h1>Mantenimiento profesional de portátiles</h1>
+<p>Más rendimiento, menos calor y mayor vida útil.</p>
+<button class="btn" onclick="document.getElementById('contacto').scrollIntoView({behavior:'smooth'})">
+Solicitar servicio
+</button>
+</div>
+</section>
+
+<section id="servicios">
+<h2 class="section-title">Servicios</h2>
+<div class="services">
+<div class="card"><h3>Limpieza interna</h3></div>
+<div class="card"><h3>Pasta térmica</h3></div>
+<div class="card"><h3>Optimización</h3></div>
+<div class="card"><h3>Instalación</h3></div>
+</div>
+</section>
+
+<section id="precios" class="pricing">
+<h2 class="section-title">Precios</h2>
+<div class="price-cards">
+<div class="price-card"><h3>Básico</h3><div class="price">$40.000</div></div>
+<div class="price-card"><h3>Profesional</h3><div class="price">$60.000</div></div>
+<div class="price-card"><h3>Premium</h3><div class="price">$100.000</div></div>
+</div>
+</section>
+
+<section id="galeria">
+<h2 class="section-title">Galería</h2>
+
+<div class="gallery">
+<img src="assets/imagen1.jpg">
+<img src="assets/imagen2.jpg">
+<img src="assets/imagen3.jpg">
+<img src="assets/imagen4.jpg">
+</div>
+
+</section>
+
+<section id="video">
+<h2 class="section-title">Video</h2>
+
+<div class="video-container">
+<video controls>
+<source src="assets/video.mp4" type="video/mp4">
+</video>
+</div>
+
+</section>
+
+<section id="contacto" class="contact">
+<h2 class="section-title">Contacto</h2>
+<form action="https://formspree.io/f/xlgprrov" method="POST">
+<input type="text" name="name" placeholder="Tu nombre" required>
+<input type="email" name="email" placeholder="Tu correo" required>
+<textarea name="message" placeholder="Describe el problema"></textarea>
+<button class="btn" type="submit">Enviar</button>
+</form>
+</section>
+
+<footer>
+<p>© 2026 Optimiza hoy, ahorra mañana</p>
+</footer>
+
+</body>
+</html>
